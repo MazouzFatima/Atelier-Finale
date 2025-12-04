@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Gestion des Salaires </title>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Gestion des Salaires</h1>
+    
+        </header>
+        <div class="card">
+            <h2>Nouvel Employé</h2>
+            <form id="formulaire">
+                <div class="form">
+                    <div class="sec">
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" placeholder="">
+                    </div>
+                    <div class="sec">
+                        <label for="prenom">Prénom :</label>
+                        <input type="text" id="prenom" placeholder="">
+                    </div>
+                </div>
+
+                <div class="form">
+                    <div class="sec">
+                        <label for="annee">Année de naissance :</label>
+                        <input type="number" id="annee" >
+                    </div>
+                    <div class="sec">
+                        <label for="rue">Rue :</label>
+                        <input type="text" id="rue" >
+                    </div>
+                </div>
+
+                <div class="sec">
+                    <label for="ville">Ville :</label>
+                    <input type="text" id="ville" >
+                </div>
+
+                <div class="sec">
+                    <label for="typeE">Type d'employé :</label>
+                    <select id="typeE" required>
+                        <option value="">-- Sélectionner un type --</option>
+                        <option value="Agent">Agent</option>
+                        <option value="Commercial">Commercial</option>
+                        <option value="Cadre">Cadre</option>
+                    </select>
+                </div>
+
+                <div id="opt" ></div>
+
+                <div class="sec">
+                    <button type="button" id="ajouter">Ajouter l'employé</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Liste des Employés</h2>
+            <div >
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Nom Complet</th>
+                            <th>Âge</th>
+                            <th>Adresse</th>
+                            <th>Salaire</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employesTableBody">
+                       
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="code.js"></script>
+</body>
+</html>
